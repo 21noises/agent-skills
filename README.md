@@ -1,12 +1,12 @@
 # Agent Skills
 
-一组通过官方 `obsidian` 命令行工具操作 Obsidian vault 的 Agent Skills。
+这是一个 Agent Skills 的市场（marketplace），用来收纳各类 skill。市场是顶层容器，按插件（plugin）组织内容：市场登记若干插件，每个插件聚焦一个领域、自带一个或多个 skill，而每个 skill 都符合通用的 Agent Skills 规范。目前市场里主要是 `obsidian` 插件，它借助官方 `obsidian` 命令行工具操作 Obsidian vault；随着收录范围扩大，面向其他领域的插件会陆续加入。
 
-本仓库既是一个 Claude Code 插件市场（marketplace），可以直接装进 Claude Code；每个插件 `skills/` 目录下的 skill 又都符合通用的 Agent Skills 规范，因此也能手动装进 Codex CLI、OpenCode 等任何支持 Agent Skills 的 Agent。市场与插件这套机制是 Claude Code 专有的，其他 Agent 走下面的手动安装即可。
+市场与插件这套层级是 Claude Code 专有的机制，因此本仓库可以作为插件市场直接装进 Claude Code。同时，因为每个插件 `skills/` 目录下的 skill 都是通用格式，它们也能脱离市场单独手动装进 Codex CLI、OpenCode 等任何支持 Agent Skills 的 Agent；这些 Agent 不认识市场与插件，走下面的手动安装即可。
 
 仓库内每个插件各占 `plugins/` 下的一个子目录，自带 `.claude-plugin/plugin.json` 与 `skills/`；根目录的 `.claude-plugin/marketplace.json` 是市场清单，登记所有插件。下文以 `obsidian` 插件为例，它位于 `plugins/obsidian/`。
 
-## 包含的 Skills
+## `obsidian` 插件包含的 Skills
 
 | Skill | 作用 |
 | --- | --- |
