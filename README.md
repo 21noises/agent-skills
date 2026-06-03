@@ -78,7 +78,15 @@ cp -R agent-skills/plugins/obsidian/skills/* ~/.codex/skills/
 
 ## 使用
 
-显式调用时直接用 skill 的原始名，前面不需要加 `obsidian:` 命名空间前缀：
+调用名取决于安装方式。通过插件市场安装时，要加上插件命名空间前缀，也就是插件名加 skill 名：
+
+```
+/obsidian:obsidian-base-author
+/obsidian:obsidian-base-query
+/obsidian:obsidian-search
+```
+
+手动安装（直接放进 skills 目录）的则不带前缀，用原始名即可：
 
 ```
 /obsidian-base-author
