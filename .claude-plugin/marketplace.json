@@ -1,0 +1,18 @@
+{
+  "name": "21noises",
+  "owner": {
+    "name": "21noises",
+    "url": "https://github.com/21noises"
+  },
+  "metadata": {
+    "description": "Agent Skills for Obsidian"
+  },
+  "plugins": [
+    {
+      "name": "obsidian",
+      "source": "./plugins/obsidian",
+      "description": "通过官方 obsidian CLI 操作 Obsidian vault 的 Agent Skills 合集。",
+      "version": "1.0.0"
+    }
+  ]
+}

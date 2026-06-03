@@ -1,0 +1,19 @@
+{
+  "name": "obsidian",
+  "version": "1.0.0",
+  "description": "一组通过官方 obsidian CLI 操作 Obsidian vault 的 Agent Skills，让 Agent 检索、读取并按需创建与维护 vault 中的内容。",
+  "author": {
+    "name": "21noises",
+    "url": "https://github.com/21noises"
+  },
+  "repository": "https://github.com/21noises/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "obsidian",
+    "bases",
+    "search",
+    "pkm",
+    "notes",
+    "cli"
+  ]
+}
